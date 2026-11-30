@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "regions": {
     "춘천시": [
       {
@@ -427,21 +427,6 @@
         "eventEndDate": "20260726"
       },
       {
-        "id": "674023",
-        "title": "병오년 해맞이 행사",
-        "addr": "강원특별자치도 강릉시 경포로 515 (안현동)",
-        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3588540_image2_1.jpg",
-        "tel": "033-640-5130",
-        "typeId": "15",
-        "mapX": "128.9067724937",
-        "mapY": "37.8052793467",
-        "place": "강릉시",
-        "period": "12.31 ~ 01.01",
-        "desc": "강원특별자치도 강릉시 경포로 515 (안현동)",
-        "eventStartDate": "20251231",
-        "eventEndDate": "20260101"
-      },
-      {
         "id": "4065912",
         "title": "빵터지는 강릉 빵 페스타",
         "addr": "강원특별자치도 강릉시 임영로131번길 6 (용강동)",
@@ -455,6 +440,21 @@
         "desc": "강원특별자치도 강릉시 임영로131번길 6 (용강동)",
         "eventStartDate": "20260522",
         "eventEndDate": "20260525"
+      },
+      {
+        "id": "674023",
+        "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+        "addr": "강원특별자치도 강릉시 경포로 515 (안현동)",
+        "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+        "tel": "033-640-5130",
+        "typeId": "15",
+        "mapX": "128.9067457491",
+        "mapY": "37.8052239456",
+        "place": "강릉시",
+        "period": "12.31 ~ 01.01",
+        "desc": "강원특별자치도 강릉시 경포로 515 (안현동)",
+        "eventStartDate": "20261231",
+        "eventEndDate": "20270101"
       },
       {
         "id": "4104765",
@@ -540,7 +540,7 @@
         "title": "태백 해바라기축제",
         "addr": "강원특별자치도 태백시 구와우길 38-20",
         "image": "https://tong.visitkorea.or.kr/cms/resource/89/4108389_image2_1.jpg",
-        "tel": "010-3371-2000",
+        "tel": "",
         "typeId": "15",
         "mapX": "128.9895710269",
         "mapY": "37.2068978478",
@@ -989,7 +989,7 @@
         "title": "국가유산 미디어아트 철원 노동당사",
         "addr": "강원특별자치도 철원군 철원읍 금강산로 265",
         "image": "https://tong.visitkorea.or.kr/cms/resource/32/4114332_image2_1.png",
-        "tel": "010-2659-9728",
+        "tel": "",
         "typeId": "15",
         "mapX": "127.2020009670",
         "mapY": "38.2552009442",
@@ -1118,21 +1118,6 @@
   "year": 2026,
   "lDongRegnCd": "51",
   "items": [
-    {
-      "id": "674023",
-      "title": "병오년 해맞이 행사",
-      "addr": "강원특별자치도 강릉시 경포로 515 (안현동)",
-      "image": "http://tong.visitkorea.or.kr/cms/resource/40/3588540_image2_1.jpg",
-      "tel": "033-640-5130",
-      "typeId": "15",
-      "mapX": "128.9067724937",
-      "mapY": "37.8052793467",
-      "place": "강릉시",
-      "period": "12.31 ~ 01.01",
-      "desc": "강원특별자치도 강릉시 경포로 515 (안현동)",
-      "eventStartDate": "20251231",
-      "eventEndDate": "20260101"
-    },
     {
       "id": "1769697",
       "title": "홍천강 꽁꽁축제",
@@ -1573,7 +1558,7 @@
       "title": "태백 해바라기축제",
       "addr": "강원특별자치도 태백시 구와우길 38-20",
       "image": "https://tong.visitkorea.or.kr/cms/resource/89/4108389_image2_1.jpg",
-      "tel": "010-3371-2000",
+      "tel": "",
       "typeId": "15",
       "mapX": "128.9895710269",
       "mapY": "37.2068978478",
@@ -1858,7 +1843,7 @@
       "title": "국가유산 미디어아트 철원 노동당사",
       "addr": "강원특별자치도 철원군 철원읍 금강산로 265",
       "image": "https://tong.visitkorea.or.kr/cms/resource/32/4114332_image2_1.png",
-      "tel": "010-2659-9728",
+      "tel": "",
       "typeId": "15",
       "mapX": "127.2020009670",
       "mapY": "38.2552009442",
@@ -2197,6 +2182,21 @@
       "desc": "강원특별자치도 강릉시 단오장길 1 (노암동)",
       "eventStartDate": "20261126",
       "eventEndDate": "20261128"
+    },
+    {
+      "id": "674023",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "addr": "강원특별자치도 강릉시 경포로 515 (안현동)",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+      "tel": "033-640-5130",
+      "typeId": "15",
+      "mapX": "128.9067457491",
+      "mapY": "37.8052239456",
+      "place": "강릉시",
+      "period": "12.31 ~ 01.01",
+      "desc": "강원특별자치도 강릉시 경포로 515 (안현동)",
+      "eventStartDate": "20261231",
+      "eventEndDate": "20270101"
     }
   ]
 }
