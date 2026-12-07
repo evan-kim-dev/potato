@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "regions": {
     "춘천시": [
       {
@@ -472,6 +472,21 @@
         "eventEndDate": "20260905"
       },
       {
+        "id": "4185155",
+        "title": "2026 강릉 로컬 푸드 팝업스토어",
+        "addr": "강원특별자치도 강릉시 성남동 109-1",
+        "image": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
+        "tel": "033-655-3230",
+        "typeId": "15",
+        "mapX": "128.8966076947",
+        "mapY": "37.7517354875",
+        "place": "강릉시",
+        "period": "12.01 ~ 12.27",
+        "desc": "강원특별자치도 강릉시 성남동 109-1",
+        "eventStartDate": "20261201",
+        "eventEndDate": "20261227"
+      },
+      {
         "id": "2853386",
         "title": "2026 단단단페스티벌",
         "addr": "강원특별자치도 강릉시 단오장길 1 (노암동)",
@@ -735,6 +750,21 @@
         "desc": "강원특별자치도 횡성군 둔내면 경강로 4708",
         "eventStartDate": "20260814",
         "eventEndDate": "20260816"
+      },
+      {
+        "id": "4181749",
+        "title": "횡성 트윙클 크리스마스가든 축제",
+        "addr": "강원특별자치도 횡성군 횡성읍 문예로 75",
+        "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+        "tel": "033-808-8007033-808-8009",
+        "typeId": "15",
+        "mapX": "127.9752016946",
+        "mapY": "37.4886360325",
+        "place": "횡성군",
+        "period": "12.18 ~ 12.27",
+        "desc": "강원특별자치도 횡성군 횡성읍 문예로 75",
+        "eventStartDate": "20261218",
+        "eventEndDate": "20261227"
       },
       {
         "id": "3334712",
@@ -2182,6 +2212,36 @@
       "desc": "강원특별자치도 강릉시 단오장길 1 (노암동)",
       "eventStartDate": "20261126",
       "eventEndDate": "20261128"
+    },
+    {
+      "id": "4185155",
+      "title": "2026 강릉 로컬 푸드 팝업스토어",
+      "addr": "강원특별자치도 강릉시 성남동 109-1",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
+      "tel": "033-655-3230",
+      "typeId": "15",
+      "mapX": "128.8966076947",
+      "mapY": "37.7517354875",
+      "place": "강릉시",
+      "period": "12.01 ~ 12.27",
+      "desc": "강원특별자치도 강릉시 성남동 109-1",
+      "eventStartDate": "20261201",
+      "eventEndDate": "20261227"
+    },
+    {
+      "id": "4181749",
+      "title": "횡성 트윙클 크리스마스가든 축제",
+      "addr": "강원특별자치도 횡성군 횡성읍 문예로 75",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+      "tel": "033-808-8007033-808-8009",
+      "typeId": "15",
+      "mapX": "127.9752016946",
+      "mapY": "37.4886360325",
+      "place": "횡성군",
+      "period": "12.18 ~ 12.27",
+      "desc": "강원특별자치도 횡성군 횡성읍 문예로 75",
+      "eventStartDate": "20261218",
+      "eventEndDate": "20261227"
     },
     {
       "id": "674023",

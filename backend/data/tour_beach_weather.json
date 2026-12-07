@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:04+09:00",
+  "updated_at": "2026-12-07T21:50+09:00",
   "api": "https://apis.data.go.kr/1360000/BeachInfoservice",
   "ops": [
     "getUltraSrtFcstBeach",
@@ -8,8 +8,14 @@
     "getSunInfoBeach"
   ],
   "count": 12,
-  "ok": 12,
-  "errors": [],
+  "ok": 11,
+  "errors": [
+    {
+      "beach_num": "226",
+      "name": "화진포(현내)",
+      "error": "getVilageFcstBeach network: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "beaches": [
     {
       "beach_num": 176,
@@ -24,17 +30,17 @@
         "beach_num": 176,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 45.0,
-        "wind_ms": 3.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 7.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 4.0,
+        "wave_m": 2.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -45,25 +51,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 45.0,
-          "wind_ms": 3.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 7.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 4.0,
+          "precip": "2.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 1.2,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 8.0,
+          "wave_m": 2.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -80,17 +86,17 @@
         "beach_num": 179,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 16.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 45.0,
-        "wind_ms": 2.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 6.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 5.0,
+        "wave_m": 1.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -101,25 +107,25 @@
           }
         },
         "ultra": {
-          "temp_c": 16.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 45.0,
-          "wind_ms": 2.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 6.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 5.0,
+          "precip": "2.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 0.6,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 90.0,
+          "wind_ms": 8.4,
+          "wave_m": 1.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -136,17 +142,17 @@
         "beach_num": 182,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 6.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 7.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 4.0,
+        "wave_m": 1.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -157,25 +163,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 6.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 7.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 4.0,
+          "precip": "1mm 미만",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 14.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 70.0,
-          "wind_ms": 2.0,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 90.0,
+          "wind_ms": 7.3,
+          "wave_m": 1.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -192,17 +198,17 @@
         "beach_num": 198,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 4.0,
-        "wave_m": 0.5,
-        "pop": 20.0,
+        "temp_c": 9.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 85.0,
+        "wind_ms": 3.0,
+        "wave_m": 1.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -213,25 +219,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 4.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 9.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 85.0,
+          "wind_ms": 3.0,
+          "precip": "1mm 미만",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "3",
-          "pty": "0",
-          "pop": 20.0,
-          "humidity": 65.0,
-          "wind_ms": 2.7,
-          "wave_m": 0.5,
-          "label": "구름많음",
-          "cond": "partly_cloudy"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 90.0,
+          "wind_ms": 7.0,
+          "wave_m": 1.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -248,17 +254,17 @@
         "beach_num": 195,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 45.0,
-        "wind_ms": 4.0,
+        "temp_c": 8.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 3.0,
         "wave_m": 0.5,
-        "pop": 0.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -269,25 +275,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 45.0,
-          "wind_ms": 4.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 8.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 3.0,
+          "precip": "1mm 미만",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 2.5,
+          "temp_c": 11.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 6.7,
           "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -304,17 +310,17 @@
         "beach_num": 201,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 9.0,
+        "temp_c": 6.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 3.0,
         "wave_m": 0.5,
-        "pop": 20.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -325,25 +331,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 9.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 6.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 3.0,
+          "precip": "2.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "3",
-          "pty": "0",
-          "pop": 20.0,
-          "humidity": 70.0,
-          "wind_ms": 3.8,
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 9.2,
           "wave_m": 0.5,
-          "label": "구름많음",
-          "cond": "partly_cloudy"
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -360,17 +366,17 @@
         "beach_num": 202,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 9.0,
+        "temp_c": 6.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 3.0,
         "wave_m": 0.5,
-        "pop": 20.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -381,25 +387,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 9.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 6.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 3.0,
+          "precip": "2.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "3",
-          "pty": "0",
-          "pop": 20.0,
-          "humidity": 70.0,
-          "wind_ms": 3.8,
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 9.2,
           "wave_m": 0.5,
-          "label": "구름많음",
-          "cond": "partly_cloudy"
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -416,17 +422,17 @@
         "beach_num": 203,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 16.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 60.0,
-        "wind_ms": 4.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 12.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 85.0,
+        "wind_ms": 9.0,
+        "wave_m": 2.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -437,25 +443,25 @@
           }
         },
         "ultra": {
-          "temp_c": 16.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 60.0,
-          "wind_ms": 4.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 12.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 85.0,
+          "wind_ms": 9.0,
+          "precip": "1mm 미만",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 16.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 3.8,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 12.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 9.1,
+          "wave_m": 2.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -472,17 +478,17 @@
         "beach_num": 262,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 16.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 8.0,
-        "wave_m": 0.5,
-        "pop": 20.0,
+        "temp_c": 6.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 85.0,
+        "wind_ms": 4.0,
+        "wave_m": 1.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -493,25 +499,25 @@
           }
         },
         "ultra": {
-          "temp_c": 16.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 8.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 6.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 85.0,
+          "wind_ms": 4.0,
+          "precip": "1.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "3",
-          "pty": "0",
-          "pop": 20.0,
-          "humidity": 65.0,
-          "wind_ms": 5.1,
-          "wave_m": 0.5,
-          "label": "구름많음",
-          "cond": "partly_cloudy"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 9.1,
+          "wave_m": 1.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -528,17 +534,17 @@
         "beach_num": 249,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 17.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 45.0,
-        "wind_ms": 5.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 6.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 90.0,
+        "wind_ms": 1.0,
+        "wave_m": 1.5,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -549,25 +555,25 @@
           }
         },
         "ultra": {
-          "temp_c": 17.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 45.0,
-          "wind_ms": 5.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 6.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 90.0,
+          "wind_ms": 1.0,
+          "precip": "2.0mm",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 15.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 1.4,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 10.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 9.4,
+          "wave_m": 1.5,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -584,17 +590,17 @@
         "beach_num": 231,
         "source": "kma_BeachInfoservice",
         "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
+          "ultra": "202612072130",
+          "vilage": "202612072000",
+          "date": "20261207"
         },
-        "temp_c": 16.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 7.0,
-        "wave_m": 0.5,
-        "pop": 0.0,
+        "temp_c": 5.0,
+        "label": "비",
+        "cond": "rain",
+        "humidity": 85.0,
+        "wind_ms": 4.0,
+        "wave_m": 1.0,
+        "pop": 60.0,
         "tide": [],
         "sun": {
           "sunrise": ":",
@@ -605,25 +611,25 @@
           }
         },
         "ultra": {
-          "temp_c": 16.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 7.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 5.0,
+          "sky": "4",
+          "pty": "1",
+          "humidity": 85.0,
+          "wind_ms": 4.0,
+          "precip": "1mm 미만",
+          "label": "비",
+          "cond": "rain"
         },
         "vilage": {
-          "temp_c": 14.0,
-          "sky": "1",
-          "pty": "0",
-          "pop": 0.0,
-          "humidity": 65.0,
-          "wind_ms": 2.4,
-          "wave_m": 0.5,
-          "label": "맑음",
-          "cond": "sunny"
+          "temp_c": 9.0,
+          "sky": "4",
+          "pty": "1",
+          "pop": 60.0,
+          "humidity": 85.0,
+          "wind_ms": 8.7,
+          "wave_m": 1.0,
+          "label": "비",
+          "cond": "rain"
         }
       }
     },
@@ -636,52 +642,7 @@
       "lat": 38.48,
       "lng": 128.44,
       "coast": "동해안",
-      "weather": {
-        "beach_num": 226,
-        "source": "kma_BeachInfoservice",
-        "base": {
-          "ultra": "202611302130",
-          "vilage": "202611302000",
-          "date": "20261130"
-        },
-        "temp_c": 15.0,
-        "label": "맑음",
-        "cond": "sunny",
-        "humidity": 50.0,
-        "wind_ms": 7.0,
-        "wave_m": 0.5,
-        "pop": 20.0,
-        "tide": [],
-        "sun": {
-          "sunrise": ":",
-          "sunset": ":",
-          "raw": {
-            "sunrise": ":",
-            "sunset": ":"
-          }
-        },
-        "ultra": {
-          "temp_c": 15.0,
-          "sky": "1",
-          "pty": "0",
-          "humidity": 50.0,
-          "wind_ms": 7.0,
-          "precip": "강수없음",
-          "label": "맑음",
-          "cond": "sunny"
-        },
-        "vilage": {
-          "temp_c": 14.0,
-          "sky": "3",
-          "pty": "0",
-          "pop": 20.0,
-          "humidity": 70.0,
-          "wind_ms": 2.2,
-          "wave_m": 0.5,
-          "label": "구름많음",
-          "cond": "partly_cloudy"
-        }
-      }
+      "weather": null
     }
   ]
 }

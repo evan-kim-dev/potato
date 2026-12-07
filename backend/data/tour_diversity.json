@@ -1,115 +1,115 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "regions": {
     "춘천시": {
-      "tourist_diversity": 88.82,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 88.82,
-      "level": "high"
+      "score": null,
+      "level": "unknown"
     },
     "원주시": {
-      "tourist_diversity": 93.92,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 93.92,
-      "level": "high"
+      "score": null,
+      "level": "unknown"
     },
     "강릉시": {
-      "tourist_diversity": 86.36,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 86.36,
-      "level": "high"
+      "score": null,
+      "level": "unknown"
     },
     "동해시": {
-      "tourist_diversity": 66.36,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 66.36,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "태백시": {
-      "tourist_diversity": 60.42,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 60.42,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "속초시": {
-      "tourist_diversity": 72.03,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 72.03,
-      "level": "high"
+      "score": null,
+      "level": "unknown"
     },
     "삼척시": {
-      "tourist_diversity": 63.23,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 63.23,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "홍천군": {
-      "tourist_diversity": 66.44,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 66.44,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "횡성군": {
-      "tourist_diversity": 62.04,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 62.04,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "영월군": {
-      "tourist_diversity": 59.84,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 59.84,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "평창군": {
-      "tourist_diversity": 64.24,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 64.24,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "정선군": {
-      "tourist_diversity": 60.92,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 60.92,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "철원군": {
-      "tourist_diversity": 60.9,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 60.9,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "화천군": {
-      "tourist_diversity": 57.89,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 57.89,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "양구군": {
-      "tourist_diversity": 57.55,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 57.55,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "인제군": {
-      "tourist_diversity": 62.43,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 62.43,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "고성군": {
-      "tourist_diversity": 62.2,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 62.2,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     },
     "양양군": {
-      "tourist_diversity": 63.96,
+      "tourist_diversity": null,
       "international_diversity": null,
-      "score": 63.96,
-      "level": "mid"
+      "score": null,
+      "level": "unknown"
     }
   },
   "source": "TourAPI AreaTarDivService areaTouDivList/areaIntlDivList",
-  "baseYm": "202610"
+  "baseYm": "202611"
 }
