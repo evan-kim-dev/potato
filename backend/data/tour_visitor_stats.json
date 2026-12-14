@@ -1,9 +1,9 @@
 {
   "source": "TourAPI DataLab locgoRegnVisitrDDList",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "period": {
-    "startYmd": "20261130",
-    "endYmd": "20261206",
+    "startYmd": "20261207",
+    "endYmd": "20261213",
     "days": 7
   },
   "regions": {}

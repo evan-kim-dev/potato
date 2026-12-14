@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "regions": {
     "춘천시": [
       {
@@ -841,8 +841,8 @@
         "image": "https://tong.visitkorea.or.kr/cms/resource/36/3515836_image2_1.jpg",
         "tel": "",
         "typeId": "12",
-        "mapX": "128.513291975832",
-        "mapY": "38.3681640977223"
+        "mapX": "128.5132919758",
+        "mapY": "38.3681640977"
       },
       {
         "id": "126785",

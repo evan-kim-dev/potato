@@ -1,7 +1,323 @@
 {
-  "updated_at": "2026-12-07",
-  "regions": {},
+  "updated_at": "2026-12-14",
+  "regions": {
+    "춘천시": [
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "f1b729a3a418e535cb5163385ae0635c",
+        "name": "남춘천역",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "기타관광",
+        "category_s": "교통시설",
+        "category": "기타관광",
+        "region": "춘천시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "389a7902d8ee9464efd324ba6144c2a8",
+        "name": "소노펫클럽앤리조트 · 비발디파크",
+        "rank": 1,
+        "category_l": "숙박",
+        "category_m": "숙박",
+        "category_s": "콘도미니엄",
+        "category": "숙박",
+        "region": "홍천군",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "ba9c2fdd5b459338fde39e8415c05873",
+        "name": "소양강스카이워크",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "문화관광",
+        "category_s": "랜드마크관광",
+        "category": "문화관광",
+        "region": "춘천시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "6799e15f2ea626e141874d96d31e12c3",
+        "name": "통나무집숯불닭갈비 · 2호점",
+        "rank": 1,
+        "category_l": "음식",
+        "category_m": "음식",
+        "category_s": "전문음식",
+        "category": "음식",
+        "region": "춘천시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "ec05e83b0633e4bc9d3a85e5cc940e14",
+        "name": "엘리시안 · 강촌CC",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "레저스포츠",
+        "category_s": "육상레저스포츠",
+        "category": "레저스포츠",
+        "region": "춘천시",
+        "baseYm": "202611"
+      }
+    ],
+    "원주시": [
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "0bfeca2105aa7bf8d83e4622e5da19ec",
+        "name": "뮤지엄산",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "문화관광",
+        "category_s": "전시시설",
+        "category": "문화관광",
+        "region": "원주시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "165c21ee361e14503f0734f977cc742f",
+        "name": "원주반계리은행나무",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "역사관광",
+        "category_s": "역사유적지",
+        "category": "역사관광",
+        "region": "원주시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "b7744a42d79f430cbe6d0e5d41744964",
+        "name": "원주종합버스터미널",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "기타관광",
+        "category_s": "교통시설",
+        "category": "기타관광",
+        "region": "원주시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "18a232ef0e78f81d9b6ecf2f4a9e2684",
+        "name": "카페고래호수",
+        "rank": 1,
+        "category_l": "음식",
+        "category_m": "음식",
+        "category_s": "카페/찻집",
+        "category": "음식",
+        "region": "원주시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "5832911688836572b44d96da55f2ba7b",
+        "name": "성문안CC",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "레저스포츠",
+        "category_s": "육상레저스포츠",
+        "category": "레저스포츠",
+        "region": "원주시",
+        "baseYm": "202611"
+      }
+    ],
+    "평창군": [
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "780f76d8aac3e96860562beea132f285",
+        "name": "정동진해변",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "자연관광",
+        "category_s": "자연경관(하천/해양)",
+        "category": "자연관광",
+        "region": "강릉시",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "c48f5f0d282aaadd6edfc8cb00a4b945",
+        "name": "미가연",
+        "rank": 1,
+        "category_l": "음식",
+        "category_m": "음식",
+        "category_s": "한식",
+        "category": "음식",
+        "region": "평창군",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "776e7e89353e146a00645ecb2456c971",
+        "name": "월정사",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "역사관광",
+        "category_s": "종교성지",
+        "category": "역사관광",
+        "region": "평창군",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "776e7e89353e146a00645ecb2456c971",
+        "name": "월정사",
+        "rank": 1,
+        "category_l": "관광지",
+        "category_m": "역사관광",
+        "category_s": "종교성지",
+        "category": "역사관광",
+        "region": "평창군",
+        "baseYm": "202611"
+      },
+      {
+        "anchor_code": "",
+        "anchor_name": "",
+        "code": "78a23ae24026d78be5ccce4fe7f4d3f4",
+        "name": "이진리커피하우스",
+        "rank": 1,
+        "category_l": "음식",
+        "category_m": "음식",
+        "category_s": "카페/찻집",
+        "category": "음식",
+        "region": "평창군",
+        "baseYm": "202611"
+      }
+    ]
+  },
   "source": "TourAPI TarRlteTarService1 areaBasedList1",
   "baseYm": "202611",
-  "by_anchor": {}
+  "by_anchor": {
+    "춘천시": {
+      "기타": [
+        {
+          "code": "f1b729a3a418e535cb5163385ae0635c",
+          "name": "남춘천역",
+          "rank": 1,
+          "category": "기타관광"
+        },
+        {
+          "code": "389a7902d8ee9464efd324ba6144c2a8",
+          "name": "소노펫클럽앤리조트 · 비발디파크",
+          "rank": 1,
+          "category": "숙박"
+        },
+        {
+          "code": "ba9c2fdd5b459338fde39e8415c05873",
+          "name": "소양강스카이워크",
+          "rank": 1,
+          "category": "문화관광"
+        },
+        {
+          "code": "6799e15f2ea626e141874d96d31e12c3",
+          "name": "통나무집숯불닭갈비 · 2호점",
+          "rank": 1,
+          "category": "음식"
+        },
+        {
+          "code": "ec05e83b0633e4bc9d3a85e5cc940e14",
+          "name": "엘리시안 · 강촌CC",
+          "rank": 1,
+          "category": "레저스포츠"
+        }
+      ]
+    },
+    "원주시": {
+      "기타": [
+        {
+          "code": "0bfeca2105aa7bf8d83e4622e5da19ec",
+          "name": "뮤지엄산",
+          "rank": 1,
+          "category": "문화관광"
+        },
+        {
+          "code": "165c21ee361e14503f0734f977cc742f",
+          "name": "원주반계리은행나무",
+          "rank": 1,
+          "category": "역사관광"
+        },
+        {
+          "code": "b7744a42d79f430cbe6d0e5d41744964",
+          "name": "원주종합버스터미널",
+          "rank": 1,
+          "category": "기타관광"
+        },
+        {
+          "code": "18a232ef0e78f81d9b6ecf2f4a9e2684",
+          "name": "카페고래호수",
+          "rank": 1,
+          "category": "음식"
+        },
+        {
+          "code": "5832911688836572b44d96da55f2ba7b",
+          "name": "성문안CC",
+          "rank": 1,
+          "category": "레저스포츠"
+        }
+      ]
+    },
+    "평창군": {
+      "기타": [
+        {
+          "code": "780f76d8aac3e96860562beea132f285",
+          "name": "정동진해변",
+          "rank": 1,
+          "category": "자연관광"
+        },
+        {
+          "code": "c48f5f0d282aaadd6edfc8cb00a4b945",
+          "name": "미가연",
+          "rank": 1,
+          "category": "음식"
+        },
+        {
+          "code": "776e7e89353e146a00645ecb2456c971",
+          "name": "월정사",
+          "rank": 1,
+          "category": "역사관광"
+        },
+        {
+          "code": "78a23ae24026d78be5ccce4fe7f4d3f4",
+          "name": "이진리커피하우스",
+          "rank": 1,
+          "category": "음식"
+        }
+      ]
+    }
+  },
+  "failed_regions": [
+    "강릉시",
+    "동해시",
+    "태백시",
+    "속초시",
+    "삼척시",
+    "홍천군",
+    "횡성군",
+    "영월군",
+    "정선군",
+    "철원군",
+    "화천군",
+    "양구군",
+    "인제군",
+    "고성군",
+    "양양군"
+  ]
 }

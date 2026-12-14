@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "regions": {
     "춘천시": [
       {
@@ -675,21 +675,6 @@
         "eventEndDate": "20260719"
       },
       {
-        "id": "1769697",
-        "title": "홍천강 꽁꽁축제",
-        "addr": "강원특별자치도 홍천군 홍천읍 갈마곡리",
-        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3580712_image2_1.JPG",
-        "tel": "033-439-5800",
-        "typeId": "15",
-        "mapX": "127.8867488167",
-        "mapY": "37.6881873125",
-        "place": "홍천군",
-        "period": "01.09 ~ 01.25",
-        "desc": "강원특별자치도 홍천군 홍천읍 갈마곡리",
-        "eventStartDate": "20260109",
-        "eventEndDate": "20260125"
-      },
-      {
         "id": "2539802",
         "title": "홍천강 별빛음악 맥주축제",
         "addr": "강원특별자치도 홍천군 홍천읍 갈마곡리",
@@ -1148,21 +1133,6 @@
   "year": 2026,
   "lDongRegnCd": "51",
   "items": [
-    {
-      "id": "1769697",
-      "title": "홍천강 꽁꽁축제",
-      "addr": "강원특별자치도 홍천군 홍천읍 갈마곡리",
-      "image": "http://tong.visitkorea.or.kr/cms/resource/12/3580712_image2_1.JPG",
-      "tel": "033-439-5800",
-      "typeId": "15",
-      "mapX": "127.8867488167",
-      "mapY": "37.6881873125",
-      "place": "홍천군",
-      "period": "01.09 ~ 01.25",
-      "desc": "강원특별자치도 홍천군 홍천읍 갈마곡리",
-      "eventStartDate": "20260109",
-      "eventEndDate": "20260125"
-    },
     {
       "id": "391883",
       "title": "대관령눈꽃축제",

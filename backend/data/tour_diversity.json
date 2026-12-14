@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "regions": {
     "춘천시": {
       "tourist_diversity": null,
@@ -60,56 +60,18 @@
       "international_diversity": null,
       "score": null,
       "level": "unknown"
-    },
-    "평창군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "정선군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "철원군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "화천군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "양구군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "인제군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "고성군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
-    },
-    "양양군": {
-      "tourist_diversity": null,
-      "international_diversity": null,
-      "score": null,
-      "level": "unknown"
     }
   },
   "source": "TourAPI AreaTarDivService areaTouDivList/areaIntlDivList",
-  "baseYm": "202611"
+  "baseYm": "202611",
+  "failed_regions": [
+    "평창군",
+    "정선군",
+    "철원군",
+    "화천군",
+    "양구군",
+    "인제군",
+    "고성군",
+    "양양군"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "sources": [
     "TourAPI DataLab locgoRegnVisitrDDList",
     "TourAPI TatsCnctrRateService tatsCnctrRatedList",
@@ -16,35 +16,35 @@
   "regions": {
     "강릉시": {
       "congestion_level": "high",
-      "congestion_score": 95.2,
+      "congestion_score": 97.7,
       "concentration": {
-        "avg_rate": 95.2,
-        "peak_rate": 98.3,
+        "avg_rate": 97.7,
+        "peak_rate": 99.2,
         "top_spots": [
+          {
+            "name": "강릉 월화거리",
+            "rate": 99.2,
+            "baseYmd": "20270102"
+          },
+          {
+            "name": "강릉 월화거리",
+            "rate": 99.2,
+            "baseYmd": "20270109"
+          },
+          {
+            "name": "강릉 월화거리",
+            "rate": 98.9,
+            "baseYmd": "20261226"
+          },
           {
             "name": "강릉 중앙시장",
             "rate": 98.3,
             "baseYmd": "20270101"
           },
           {
-            "name": "강릉 선교장",
-            "rate": 96.1,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "강릉 월화거리",
-            "rate": 95.8,
-            "baseYmd": "20261225"
-          },
-          {
             "name": "강릉 경포해수욕장",
-            "rate": 95.3,
+            "rate": 97.7,
             "baseYmd": "20270102"
-          },
-          {
-            "name": "강릉커피거리",
-            "rate": 95.3,
-            "baseYmd": "20270101"
           }
         ]
       },
@@ -62,12 +62,12 @@
       "dispersion_targets": [
         {
           "region": "정선군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "평창군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
@@ -79,21 +79,11 @@
     },
     "고성군": {
       "congestion_level": "high",
-      "congestion_score": 92.8,
+      "congestion_score": 90.2,
       "concentration": {
-        "avg_rate": 92.8,
-        "peak_rate": 96.0,
+        "avg_rate": 90.2,
+        "peak_rate": 94.7,
         "top_spots": [
-          {
-            "name": "거진11리해변",
-            "rate": 96.0,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "6.25 전쟁체험전시관",
-            "rate": 95.0,
-            "baseYmd": "20270102"
-          },
           {
             "name": "공현진1리해변",
             "rate": 94.7,
@@ -101,23 +91,28 @@
           },
           {
             "name": "고성 통일전망타워",
-            "rate": 93.5,
+            "rate": 93.2,
             "baseYmd": "20270101"
           },
           {
             "name": "고성 DMZ박물관",
             "rate": 93.1,
             "baseYmd": "20270102"
+          },
+          {
+            "name": "6.25 전쟁체험전시관",
+            "rate": 92.6,
+            "baseYmd": "20270101"
+          },
+          {
+            "name": "6.25 전쟁체험전시관",
+            "rate": 89.5,
+            "baseYmd": "20270102"
           }
         ]
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
@@ -125,7 +120,7 @@
       "dispersion_targets": [
         {
           "region": "양구군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
@@ -142,9 +137,9 @@
     },
     "동해시": {
       "congestion_level": "high",
-      "congestion_score": 98.7,
+      "congestion_score": 98.6,
       "concentration": {
-        "avg_rate": 98.7,
+        "avg_rate": 98.6,
         "peak_rate": 99.8,
         "top_spots": [
           {
@@ -205,9 +200,9 @@
     },
     "삼척시": {
       "congestion_level": "high",
-      "congestion_score": 94.3,
+      "congestion_score": 94.8,
       "concentration": {
-        "avg_rate": 94.3,
+        "avg_rate": 94.8,
         "peak_rate": 98.2,
         "top_spots": [
           {
@@ -251,7 +246,7 @@
       "dispersion_targets": [
         {
           "region": "정선군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
@@ -268,34 +263,34 @@
     },
     "속초시": {
       "congestion_level": "high",
-      "congestion_score": 99.0,
+      "congestion_score": 99.1,
       "concentration": {
-        "avg_rate": 99.0,
-        "peak_rate": 99.9,
+        "avg_rate": 99.1,
+        "peak_rate": 99.8,
         "top_spots": [
-          {
-            "name": "동명항",
-            "rate": 99.9,
-            "baseYmd": "20270101"
-          },
           {
             "name": "대포항",
             "rate": 99.8,
-            "baseYmd": "20270101"
+            "baseYmd": "20270102"
           },
           {
-            "name": "등대해변",
-            "rate": 99.5,
+            "name": "동명항",
+            "rate": 99.7,
             "baseYmd": "20270101"
           },
           {
             "name": "베니키아 산과바다(대포항)",
-            "rate": 99.5,
+            "rate": 99.6,
+            "baseYmd": "20270102"
+          },
+          {
+            "name": "등대해변",
+            "rate": 99.2,
             "baseYmd": "20270101"
           },
           {
-            "name": "석봉도자기미술관",
-            "rate": 98.6,
+            "name": "베니키아 산과바다(대포항)",
+            "rate": 98.7,
             "baseYmd": "20270101"
           }
         ]
@@ -330,51 +325,25 @@
       ]
     },
     "양구군": {
-      "congestion_level": "high",
-      "congestion_score": 89.7,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 89.7,
-        "peak_rate": 93.0,
-        "top_spots": [
-          {
-            "name": "양구선사박물관",
-            "rate": 93.0,
-            "baseYmd": "20261212"
-          },
-          {
-            "name": "양구근현대사박물관",
-            "rate": 90.1,
-            "baseYmd": "20261212"
-          },
-          {
-            "name": "양구근현대사박물관",
-            "rate": 90.1,
-            "baseYmd": "20261219"
-          },
-          {
-            "name": "양구근현대사박물관",
-            "rate": 89.5,
-            "baseYmd": "20261226"
-          },
-          {
-            "name": "양구선사박물관",
-            "rate": 89.3,
-            "baseYmd": "20261219"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
+        {
+          "region": "화천군",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
         {
           "region": "고성군",
           "level": "high",
@@ -384,19 +353,14 @@
           "region": "인제군",
           "level": "high",
           "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "화천군",
-          "level": "high",
-          "reason": "인구감소·한산 인접"
         }
       ]
     },
     "양양군": {
       "congestion_level": "high",
-      "congestion_score": 95.0,
+      "congestion_score": 97.0,
       "concentration": {
-        "avg_rate": 95.0,
+        "avg_rate": 97.0,
         "peak_rate": 99.7,
         "top_spots": [
           {
@@ -405,34 +369,29 @@
             "baseYmd": "20270101"
           },
           {
-            "name": "낙산항",
-            "rate": 95.9,
-            "baseYmd": "20270101"
+            "name": "낙산사",
+            "rate": 99.4,
+            "baseYmd": "20270102"
           },
           {
-            "name": "낙산항",
-            "rate": 95.8,
+            "name": "동명서원",
+            "rate": 97.0,
             "baseYmd": "20261225"
           },
           {
-            "name": "낙산 해수욕장",
-            "rate": 94.3,
-            "baseYmd": "20261225"
+            "name": "동명서원",
+            "rate": 96.7,
+            "baseYmd": "20270102"
           },
           {
-            "name": "낙산 해수욕장",
-            "rate": 94.2,
-            "baseYmd": "20270101"
+            "name": "낙산항",
+            "rate": 96.3,
+            "baseYmd": "20270102"
           }
         ]
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": false,
@@ -456,38 +415,12 @@
       ]
     },
     "영월군": {
-      "congestion_level": "high",
-      "congestion_score": 81.3,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 81.3,
-        "peak_rate": 96.9,
-        "top_spots": [
-          {
-            "name": "고씨굴 (강원고생대 국가지질공원)",
-            "rate": 96.9,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "고씨굴 (강원고생대 국가지질공원)",
-            "rate": 87.6,
-            "baseYmd": "20270103"
-          },
-          {
-            "name": "구룡산(강원)",
-            "rate": 83.8,
-            "baseYmd": "20261229"
-          },
-          {
-            "name": "고씨굴 (강원고생대 국가지질공원)",
-            "rate": 80.4,
-            "baseYmd": "20261225"
-          },
-          {
-            "name": "고씨굴 (강원고생대 국가지질공원)",
-            "rate": 80.0,
-            "baseYmd": "20270101"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
       "diversity": {
@@ -499,20 +432,20 @@
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "정선군",
-          "level": "high",
-          "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "태백시",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "평창군",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
+        {
+          "region": "태백시",
           "level": "high",
           "reason": "인구감소·한산 인접"
         }
@@ -520,9 +453,9 @@
     },
     "원주시": {
       "congestion_level": "high",
-      "congestion_score": 93.4,
+      "congestion_score": 92.5,
       "concentration": {
-        "avg_rate": 93.4,
+        "avg_rate": 92.5,
         "peak_rate": 99.5,
         "top_spots": [
           {
@@ -532,22 +465,22 @@
           },
           {
             "name": "뮤지엄산",
-            "rate": 99.2,
+            "rate": 98.4,
             "baseYmd": "20270101"
           },
           {
             "name": "단관공원",
-            "rate": 96.6,
+            "rate": 96.5,
             "baseYmd": "20261225"
           },
           {
             "name": "뮤지엄산",
-            "rate": 95.5,
+            "rate": 91.7,
             "baseYmd": "20261225"
           },
           {
             "name": "단관공원",
-            "rate": 92.1,
+            "rate": 90.9,
             "baseYmd": "20261226"
           }
         ]
@@ -566,26 +499,26 @@
       "dispersion_targets": [
         {
           "region": "영월군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "평창군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "횡성군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         }
       ]
     },
     "인제군": {
       "congestion_level": "high",
-      "congestion_score": 83.6,
+      "congestion_score": 83.1,
       "concentration": {
-        "avg_rate": 83.6,
+        "avg_rate": 83.1,
         "peak_rate": 100.0,
         "top_spots": [
           {
@@ -610,166 +543,99 @@
           },
           {
             "name": "비밀의정원",
-            "rate": 78.7,
-            "baseYmd": "20261210"
+            "rate": 76.8,
+            "baseYmd": "20261229"
           }
         ]
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
       "label": "혼잡 예상",
       "dispersion_targets": [
+        {
+          "region": "양구군",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
+        {
+          "region": "홍천군",
+          "level": "mid",
+          "reason": "인접 한산 권역"
+        },
         {
           "region": "고성군",
           "level": "high",
           "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "양구군",
-          "level": "high",
-          "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "속초시",
-          "level": "high",
-          "reason": "인접 한산 권역"
         }
       ]
     },
     "정선군": {
-      "congestion_level": "high",
-      "congestion_score": 96.5,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 96.5,
-        "peak_rate": 99.5,
-        "top_spots": [
-          {
-            "name": "고한 구공탄시장",
-            "rate": 99.5,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "고한 구공탄시장",
-            "rate": 98.3,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "메이힐스리조트",
-            "rate": 96.4,
-            "baseYmd": "20270103"
-          },
-          {
-            "name": "메이힐스리조트",
-            "rate": 96.1,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "도롱이연못",
-            "rate": 95.5,
-            "baseYmd": "20270102"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "영월군",
-          "level": "high",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
+        {
+          "region": "평창군",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "태백시",
           "level": "high",
           "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "삼척시",
-          "level": "high",
-          "reason": "인접 한산 권역"
         }
       ]
     },
     "철원군": {
-      "congestion_level": "high",
-      "congestion_score": 72.7,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 72.7,
-        "peak_rate": 80.7,
-        "top_spots": [
-          {
-            "name": "대교천 현무암 협곡 (한탄강 유네스코 세계지질공원)",
-            "rate": 80.7,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "금연저수지",
-            "rate": 74.7,
-            "baseYmd": "20261225"
-          },
-          {
-            "name": "대교천 현무암 협곡 (한탄강 유네스코 세계지질공원)",
-            "rate": 72.4,
-            "baseYmd": "20261213"
-          },
-          {
-            "name": "대교천 현무암 협곡 (한탄강 유네스코 세계지질공원)",
-            "rate": 72.3,
-            "baseYmd": "20261212"
-          },
-          {
-            "name": "대교천 현무암 협곡 (한탄강 유네스코 세계지질공원)",
-            "rate": 72.1,
-            "baseYmd": "20270102"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "양구군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "화천군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         }
       ]
     },
     "춘천시": {
       "congestion_level": "high",
-      "congestion_score": 97.0,
+      "congestion_score": 98.2,
       "concentration": {
-        "avg_rate": 97.0,
+        "avg_rate": 98.2,
         "peak_rate": 100.0,
         "top_spots": [
           {
@@ -788,14 +654,14 @@
             "baseYmd": "20270103"
           },
           {
-            "name": "공지천 조각공원",
-            "rate": 97.3,
-            "baseYmd": "20261220"
+            "name": "강촌레일바이크(경강역)",
+            "rate": 100.0,
+            "baseYmd": "20270109"
           },
           {
-            "name": "공지천 조각공원",
-            "rate": 95.8,
-            "baseYmd": "20261213"
+            "name": "강아지숲",
+            "rate": 99.8,
+            "baseYmd": "20261220"
           }
         ]
       },
@@ -813,17 +679,17 @@
       "dispersion_targets": [
         {
           "region": "양구군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "화천군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "홍천군",
-          "level": "high",
+          "level": "mid",
           "reason": "인접 한산 권역"
         }
       ]
@@ -876,12 +742,12 @@
       "dispersion_targets": [
         {
           "region": "영월군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "정선군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
@@ -892,38 +758,12 @@
       ]
     },
     "홍천군": {
-      "congestion_level": "high",
-      "congestion_score": 98.5,
+      "congestion_level": "mid",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 98.5,
-        "peak_rate": 99.4,
-        "top_spots": [
-          {
-            "name": "소노벨 비발디파크 오션월드",
-            "rate": 99.4,
-            "baseYmd": "20261212"
-          },
-          {
-            "name": "소노벨 비발디파크 오션월드",
-            "rate": 98.8,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "소노벨 비발디파크 오션월드",
-            "rate": 98.6,
-            "baseYmd": "20261213"
-          },
-          {
-            "name": "소노벨 비발디파크 오션월드",
-            "rate": 98.5,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "소노벨 비발디파크 오션월드",
-            "rate": 98.3,
-            "baseYmd": "20261220"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
       "diversity": {
@@ -935,121 +775,64 @@
       "resource": {},
       "visitors": {},
       "is_population_decline": false,
-      "label": "혼잡 예상",
+      "label": "보통",
       "dispersion_targets": [
         {
-          "region": "인제군",
-          "level": "high",
-          "reason": "인구감소·한산 인접"
-        },
-        {
           "region": "평창군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "횡성군",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
+        {
+          "region": "인제군",
           "level": "high",
           "reason": "인구감소·한산 인접"
         }
       ]
     },
     "화천군": {
-      "congestion_level": "high",
-      "congestion_score": 99.1,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 99.1,
-        "peak_rate": 99.9,
-        "top_spots": [
-          {
-            "name": "산타우체국",
-            "rate": 99.9,
-            "baseYmd": "20261226"
-          },
-          {
-            "name": "산타우체국",
-            "rate": 99.6,
-            "baseYmd": "20261212"
-          },
-          {
-            "name": "산타우체국",
-            "rate": 99.6,
-            "baseYmd": "20261219"
-          },
-          {
-            "name": "산천어커피박물관",
-            "rate": 99.4,
-            "baseYmd": "20261226"
-          },
-          {
-            "name": "산천어커피박물관",
-            "rate": 98.9,
-            "baseYmd": "20261212"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "양구군",
-          "level": "high",
+          "level": "low",
+          "reason": "인구감소·한산 인접"
+        },
+        {
+          "region": "철원군",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "인제군",
           "level": "high",
           "reason": "인구감소·한산 인접"
-        },
-        {
-          "region": "철원군",
-          "level": "high",
-          "reason": "인구감소·한산 인접"
         }
       ]
     },
     "횡성군": {
-      "congestion_level": "high",
-      "congestion_score": 99.3,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 99.3,
-        "peak_rate": 100.0,
-        "top_spots": [
-          {
-            "name": "둔내자연휴양림",
-            "rate": 100.0,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "태기산",
-            "rate": 99.5,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "웰리힐리파크 스노우파크",
-            "rate": 99.4,
-            "baseYmd": "20270101"
-          },
-          {
-            "name": "둔내자연휴양림",
-            "rate": 99.3,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "웰리힐리파크 스노우파크",
-            "rate": 99.3,
-            "baseYmd": "20270102"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
       "diversity": {
@@ -1061,84 +844,53 @@
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "평창군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
-          "region": "원주시",
-          "level": "high",
+          "region": "홍천군",
+          "level": "mid",
           "reason": "인접 한산 권역"
         },
         {
-          "region": "홍천군",
+          "region": "원주시",
           "level": "high",
           "reason": "인접 한산 권역"
         }
       ]
     },
     "평창군": {
-      "congestion_level": "high",
-      "congestion_score": 98.2,
+      "congestion_level": "low",
+      "congestion_score": null,
       "concentration": {
-        "avg_rate": 98.2,
-        "peak_rate": 99.2,
-        "top_spots": [
-          {
-            "name": "2018 평창동계올림픽대회 및 동계패럴림픽대회 기념관",
-            "rate": 99.2,
-            "baseYmd": "20261226"
-          },
-          {
-            "name": "모나용평",
-            "rate": 98.8,
-            "baseYmd": "20270102"
-          },
-          {
-            "name": "모나용평",
-            "rate": 98.5,
-            "baseYmd": "20261227"
-          },
-          {
-            "name": "모나용평",
-            "rate": 97.9,
-            "baseYmd": "20261220"
-          },
-          {
-            "name": "모나용평",
-            "rate": 97.9,
-            "baseYmd": "20261226"
-          }
-        ]
+        "avg_rate": null,
+        "peak_rate": null,
+        "top_spots": []
       },
       "demand": {},
-      "diversity": {
-        "tourist_diversity": null,
-        "international_diversity": null,
-        "score": null,
-        "level": "unknown"
-      },
+      "diversity": {},
       "resource": {},
       "visitors": {},
       "is_population_decline": true,
-      "label": "혼잡 예상",
+      "label": "한산·여유",
       "dispersion_targets": [
         {
           "region": "영월군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "정선군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         },
         {
           "region": "횡성군",
-          "level": "high",
+          "level": "low",
           "reason": "인구감소·한산 인접"
         }
       ]
